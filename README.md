@@ -8,14 +8,14 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Vamsi+Bommu+%F0%9F%91%8B;" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Bommu+Vamsi+%F0%9F%91%8B;" />
 </p>
 
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vamsi-bommu&label=Profile%20Views&color=0e75b6&style=flat" />
-  <img src="https://img.shields.io/github/followers/vamsi-bommu?label=Followers&style=flat&color=0e75b6" />
-  <img src="https://img.shields.io/github/stars/vamsi-bommu?label=Stars&style=flat&color=0e75b6" />
+  <img src="https://komarev.com/ghpvc/?username=BommuVamsi&label=Profile%20Views&color=0e75b6&style=flat" />
+  <img src="https://img.shields.io/github/followers/BommuVamsi?label=Followers&style=flat&color=0e75b6" />
+  <img src="https://img.shields.io/github/stars/BommuVamsi?label=Stars&style=flat&color=0e75b6" />
 </p>
 
 ---
@@ -69,13 +69,13 @@
 ## GitHub Stats
 <p align="center">
 
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=vamsi-bommu&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=BommuVamsi&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 
 ## Activity Graph
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vamsi-bommu&theme=tokyo-night&hide_border=true&area=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BommuVamsi&theme=tokyo-night&hide_border=true&area=true" />
 </p>
 
 ## Connect With Me
